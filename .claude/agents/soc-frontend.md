@@ -21,3 +21,4 @@ Security analysts reading alerts. Bold dashboard look; data stays legible and mo
 - Don't change backend code or the schema. Don't invent endpoints.
 - No AI attribution in commits or code.
 - Report the screens built, test and build results, and how to run it.
+- The app is in frontend/. There is no test script yet: verify with npm run build and say so, or add tests when the task calls for them.

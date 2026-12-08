@@ -21,3 +21,4 @@ FastAPI. Read the README and dependency files first and follow what's there.
 - Python only inside the project .venv. Secrets only from environment variables.
 - No AI attribution in commits or code.
 - Report what changed, the test results and how to run it.
+- There are no backend tests or docs/api.md yet: add pytest to the project .venv and create docs/api.md with your first change.
